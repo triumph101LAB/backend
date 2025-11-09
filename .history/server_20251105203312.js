@@ -1,0 +1,10 @@
+const dotenv  = require("dotenv")
+dotenv.config({ path:"./config.env"})
+const app = require("./app")
+const mongoose = require("mongoose")
+const port = process.env.PORT || 3030
+const uri = process.env.MONGODB_URI 
+mongoose.connect(uri).then(()=>{})
+app.listen(port, () =>{
+    console.log(`Server started on ${port}`)
+})

@@ -1,0 +1,22 @@
+extends layout
+
+block content
+  .container.mt-5
+    .row.justify-content-center
+      .col-md-6
+        .card.shadow-sm
+          .card-body
+            h2.card-title.mb-4.text-center Login
+            form(method="POST", action="/api/v1/auth/login")
+              .mb-3
+                label.form-label(for="email") Email
+                input#email.form-control(type="email", name="email", required)
+              .mb-3
+                label.form-label(for="password") Password
+                input#password.form-control(type="password", name="password", required)
+              button.btn.btn-primary.w-100(type="submit") Sign in
+            hr
+            .text-center
+              //- This is a placeholder for a Google OAuth flow; implement route separately
+              a.btn.btn-outline-danger(href="/auth/google")
+                | Sign in with Google

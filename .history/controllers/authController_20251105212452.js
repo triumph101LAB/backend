@@ -1,0 +1,12 @@
+import AppError from "../utils/appError";
+import catchAsync from "../utils/catchAsync";
+const User = req
+
+export const signUp = catchAsync( async (req, res, next) => {
+    var {email, password, passwordConfirm} = req.body
+    // if(email && password){
+    //     console.log("sign up successful")
+    // } else {
+    //     next(AppError("Passwords dont match", 403))
+    // }
+})

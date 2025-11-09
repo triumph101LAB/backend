@@ -1,0 +1,60 @@
+{
+  id: '100665685026726435515',
+  displayName: 'odili triumph',
+  name: { familyName: 'triumph', givenName: 'odili' },
+  emails: [ { value: 'odilitriumphifeatu@gmail.com', verified: true } ],
+  photos: [
+    {
+      value: 'https://lh3.googleusercontent.com/a/ACg8ocLZvZX4JBMSkcCDi5kbJALDOpZBZk-yaBeMx2-mmwXf_C9fOgs=s96-c'
+    }
+  ],
+  provider: 'google',
+  _raw: '{\n' +
+    '  "sub": "100665685026726435515",\n' +
+    '  "name": "odili triumph",\n' +
+    '  "given_name": "odili",\n' +
+    '  "family_name": "triumph",\n' +
+    '  "picture": "https://lh3.googleusercontent.com/a/ACg8ocLZvZX4JBMSkcCDi5kbJALDOpZBZk-yaBeMx2-mmwXf_C9fOgs\\u003ds96-c",\n' +
+    '  "email": "odilitriumphifeatu@gmail.com",\n' +
+    '  "email_verified": true\n' +
+    '}',
+  _json: {
+    sub: '100665685026726435515',
+    name: 'odili triumph',
+    given_name: 'odili',
+    family_name: 'triumph',
+    picture: 'https://lh3.googleusercontent.com/a/ACg8ocLZvZX4JBMSkcCDi5kbJALDOpZBZk-yaBeMx2-mmwXf_C9fOgs=s96-c',
+    email: 'odilitriumphifeatu@gmail.com',
+    email_verified: true
+  }
+}
+{
+  id: '100665685026726435515',
+  displayName: 'odili triumph',
+  name: { familyName: 'triumph', givenName: 'odili' },
+  emails: [ { value: 'odilitriumphifeatu@gmail.com', verified: true } ],
+  photos: [
+    {
+      value: 'https://lh3.googleusercontent.com/a/ACg8ocLZvZX4JBMSkcCDi5kbJALDOpZBZk-yaBeMx2-mmwXf_C9fOgs=s96-c'
+    }
+  ],
+  provider: 'google',
+  _raw: '{\n' +
+    '  "sub": "100665685026726435515",\n' +
+    '  "name": "odili triumph",\n' +
+    '  "given_name": "odili",\n' +
+    '  "family_name": "triumph",\n' +
+    '  "picture": "https://lh3.googleusercontent.com/a/ACg8ocLZvZX4JBMSkcCDi5kbJALDOpZBZk-yaBeMx2-mmwXf_C9fOgs\\u003ds96-c",\n' +
+    '  "email": "odilitriumphifeatu@gmail.com",\n' +
+ "email_verified": true\n' +
+    '}',
+  _json: {
+    sub: '100665685026726435515',
+    name: 'odili triumph',
+    given_name: 'odili',
+    family_name: 'triumph',
+    picture: 'https://lh3.googleusercontent.com/a/ACg8ocLZvZX4JBMSkcCDi5kbJALDOpZBZk-yaBeMx2-mmwXf_C9fOgs=s96-c',
+    email: 'odilitriumphifeatu@gmail.com',
+    email_verified: true
+  }
+}

@@ -1,0 +1,28 @@
+const { Schema, model } = require("mongoose")
+const validator = require("validator")
+
+const userSchema = new Schema({
+    email: {
+        type: String,
+        unique: true,
+        required: [true, 'Email is required'],
+        validate: {
+            validator: function (email) {
+                return validator.isEmail(email)
+            },
+            message: props => `${props.value} is not a valid email`
+        }
+    },
+    password:{
+        type:String,
+        required:[true, 'Password is required'],
+    },
+    confirmPassword:{
+        type:String,
+        required:
+    }
+
+    
+}, {timestamps:true},)// for tracking updates on the user's account
+
+module.exports = model('User', userSchema)

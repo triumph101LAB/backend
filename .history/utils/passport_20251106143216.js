@@ -1,0 +1,14 @@
+const passport = require('passport')
+c
+// Use the modern Google OAuth 2.0 strategy. The package exports a `Strategy` class.
+const { Strategy: GoogleStrategy } = require('passport-google-oauth20')
+
+passport.use(
+   new GoogleStrategy(
+      {
+         clientID: process.env.CLIENT_ID,
+         clientSecret: process.env.CLIENT_SECRET,
+         callbackURL: '/auth/google/redirect'
+      }, (accessToken,refreshToken,profile,done) => {
+            console.log(profile)
+      }))
