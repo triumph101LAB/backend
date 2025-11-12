@@ -1,0 +1,6 @@
+const cron = require('node-cron');
+const User = require('../models/userModel')
+
+cron.schedule('*/30* * * *', async () =>{
+    
+})

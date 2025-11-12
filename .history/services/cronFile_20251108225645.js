@@ -1,0 +1,9 @@
+const cron = require('node-cron');
+const User = require('../models/userModel')
+
+cron.schedule('*/30* * * *', async () =>{
+    console.log('Running scheduled email check....');
+    try{
+        
+    }
+})
